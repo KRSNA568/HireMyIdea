@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-pall: var(--font-instrument-sans), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+}
+
+@utility font-pall {
+  font-family: var(--font-pall);
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-pall);
+  letter-spacing: -0.02em;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
